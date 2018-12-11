@@ -1,1 +1,1 @@
-Diretrizes para um bom biefing
+Diretrizes para um bom briefing
