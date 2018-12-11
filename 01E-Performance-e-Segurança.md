@@ -5,8 +5,8 @@ Nos forneça se possível o acesso ao seu FTP / cPanel para podermos analisar se
 
 Mapeamento:
 
-Dominio
-Provedor
-Framework de desenvolvimento
-Banco de dados
-Mapa do site (sketch/Mockup)
+* Dominio
+* Provedor
+* Framework de desenvolvimento
+* Banco de dados
+* Mapa do site (sketch/Mockup)
